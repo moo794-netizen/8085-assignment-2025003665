@@ -1,3 +1,10 @@
+
+; Name: Mohamed Hisham Mohamed
+; Student ID: 2025003665
+; Section: 6
+; Question: 3
+; Count even and odd numbers in an array
+
 LDA 2500H
 MOV D, A
 LXI H, 2501H
